@@ -11,6 +11,9 @@ profile:
   more_info: >
     <p>MPD Experiment at NICA</p>
     <p>Dubna, Moscow Region, Russia</p>
+    <p><strong>Email:</strong><br>
+    <a href="mailto:sudhir@jinr.ru">sudhir@jinr.ru</a><br>
+    <a href="mailto:sudhirrode11@gmail.com">sudhirrode11@gmail.com</a></p>
 
 selected_papers: true
 social: true
