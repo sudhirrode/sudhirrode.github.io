@@ -10,6 +10,11 @@ description: >
 url: https://sudhirrode.github.io # replace 'sudhirrode' if your GitHub username is different
 baseurl: # leave completely blank
 
+exclude:
+  - _posts/
+  - _news/
+  - _projects/
+
 
 # -----------------------------------------------------------------------------
 # Third Party Libraries
