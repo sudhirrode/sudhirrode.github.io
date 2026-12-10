@@ -9,6 +9,7 @@ description: >
 
 url: https://sudhirrode.github.io # replace 'sudhirrode' if your GitHub username is different
 baseurl: # leave completely blank
+theme: al-folio
 
 exclude:
   - _posts/
