@@ -7,5 +7,21 @@ contact_note: >
 description: >
   Personal academic website of Dr. Sudhir Pandurang Rode, Scientific Researcher at JINR, Dubna.
 
-url: https://github.io # replace 'sudhirrode' if your GitHub username is different
+url: https://sudhirrode.github.io # replace 'sudhirrode' if your GitHub username is different
 baseurl: # leave completely blank
+
+
+# -----------------------------------------------------------------------------
+# Third Party Libraries
+# -----------------------------------------------------------------------------
+
+third_party_libraries:
+  download: false
+  bootstrap-table:
+    integrity:
+      css: sha256-u2/63R/z2C9T8T+r+2Q2o9C/6x7w==
+      js: sha256-6x7w==
+    url:
+      css: https://jsdelivr.net
+      js: https://jsdelivr.net
+
